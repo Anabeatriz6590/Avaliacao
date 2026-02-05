@@ -1,0 +1,18 @@
+ARQUIVO DE BACKUP DO SQL SERVER (SIMULADO)
+
+Banco de Dados: Library
+Tabelas:
+- Livros
+- Emprestimos
+
+Este arquivo é uma representação conceitual de um backup do SQL Server (.bak).
+O banco de dados real pode ser recriado executando o script dump.sql, que está incluído nesse repositório
+
+Motivos:
+- Portabilidade
+- Boas práticas de versionamento
+- Independência de ambiente
+
+## Considerações:
+- O .bak está simulado no repositório, porque backups binários não são ideais para versionamento
+- A estrutura real pode ser reproduzida integralmente pelo dump.sql.
